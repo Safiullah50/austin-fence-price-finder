@@ -1,0 +1,3 @@
+"""Austin fence-material price finder."""
+
+__version__ = "0.1.0"
